@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
@@ -21,15 +20,14 @@
         <!-- JUnit Version -->
         <junit.version>5.10.2</junit.version>
 
-        <!-- SonarQube Configuration -->
-        <sonar.projectKey>simple-calculator</sonar.projectKey>
+        <!-- SonarQube Configuration (Must match SonarQube Project Key exactly) -->
+        <sonar.projectKey>Simple-Calculator</sonar.projectKey>
         <sonar.projectName>Simple Calculator</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
     <!-- Dependencies -->
     <dependencies>
-
         <!-- JUnit 5 Dependency -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
@@ -37,13 +35,11 @@
             <version>${junit.version}</version>
             <scope>test</scope>
         </dependency>
-
     </dependencies>
 
     <!-- Build Plugins -->
     <build>
         <plugins>
-
             <!-- Maven Compiler Plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -64,7 +60,6 @@
                 <artifactId>sonar-maven-plugin</artifactId>
                 <version>5.8.0.7211</version>
             </plugin>
-
         </plugins>
     </build>
 
